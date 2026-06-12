@@ -1,0 +1,36 @@
+name: flutter_launch_store
+description: A Flutter plugin for launching a Store in the mobile platform. Supports AppStore, PlayStore and AppGallery.
+version: 1.0.8
+homepage: https://github.com/deakjahn/flutter_launch_store
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: io.flutter.plugins.flutter_launch_store
+        pluginClass: StoreLauncherPlugin
+      ios:
+        pluginClass: StoreLauncherPlugin
+
+funding:
+  - https://buymeacoffee.com/deakjahn
+
+topics:
+  - flutter
+  - play-store
+  - app-store
+  - app-gallery
